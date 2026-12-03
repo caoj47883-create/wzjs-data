@@ -1,0 +1,108 @@
+{
+  "patchId": "813358",
+  "title": "12月3日版本更新公告",
+  "sourceUrl": "https://pvp.qq.com/web201706/newsdetail.shtml?G_Biz=18&tid=813358",
+  "fetchedAt": "2026-12-03T07:31:29+00:00",
+  "sections": {
+    "夺宝更新": 35,
+    "问题修复": 8,
+    "英雄调整": 19
+  },
+  "changes": [
+    {
+      "type": "hero",
+      "name": "盾山",
+      "text": "二技能：范围成长：175~200 → 175",
+      "from": "二技能：范围成长：175~200",
+      "to": "175"
+    },
+    {
+      "type": "hero",
+      "name": "盾山",
+      "text": "二技能：位移距离：450(单人)/375(抱队友) → 400~450",
+      "from": "二技能：位移距离：450(单人)/375(抱队友)",
+      "to": "400~450"
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "二、三技能：施法距离：900 → 850",
+      "from": "二、三技能：施法距离：900",
+      "to": "850"
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "游戏版本V121",
+      "from": null,
+      "to": null
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "2026刘邦戈娅源梦皮肤设计大赛投稿正式开启",
+      "from": null,
+      "to": null
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "2026英雄玩法升级共创活动",
+      "from": null,
+      "to": null
+    }
+  ],
+  "heroNames": [
+    "盾山",
+    "鲁班大师"
+  ],
+  "itemNames": [],
+  "warnings": [],
+  "llm": null,
+  "changesSource": "heuristic",
+  "heuristicChanges": [
+    {
+      "type": "hero",
+      "name": "盾山",
+      "text": "二技能：范围成长：175~200 → 175",
+      "from": "二技能：范围成长：175~200",
+      "to": "175"
+    },
+    {
+      "type": "hero",
+      "name": "盾山",
+      "text": "二技能：位移距离：450(单人)/375(抱队友) → 400~450",
+      "from": "二技能：位移距离：450(单人)/375(抱队友)",
+      "to": "400~450"
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "二、三技能：施法距离：900 → 850",
+      "from": "二、三技能：施法距离：900",
+      "to": "850"
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "游戏版本V121",
+      "from": null,
+      "to": null
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "2026刘邦戈娅源梦皮肤设计大赛投稿正式开启",
+      "from": null,
+      "to": null
+    },
+    {
+      "type": "hero",
+      "name": "鲁班大师",
+      "text": "2026英雄玩法升级共创活动",
+      "from": null,
+      "to": null
+    }
+  ],
+  "heuristicChangeCount": 6
+}
