@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.09.173",
+  "dataVersion": "2026.12.17.183",
   "engineVersion": "1.0.0",
   "minAppVersion": "2.1.0",
-  "publishedAt": "2026-12-09T11:31:53+0000",
-  "notes": "自动更新：12月10日版本更新公告",
+  "publishedAt": "2026-12-16T21:08:24+0000",
+  "notes": "自动更新：12月17日版本更新公告",
   "patch": {
-    "id": "813640",
-    "title": "12月10日版本更新公告",
-    "date": "2026-12-09",
-    "sourceUrl": "https://pvp.qq.com/web201706/newsdetail.shtml?G_Biz=18&tid=813640"
+    "id": "813864",
+    "title": "12月17日版本更新公告",
+    "date": "2026-12-16",
+    "sourceUrl": "https://pvp.qq.com/web201706/newsdetail.shtml?G_Biz=18&tid=813864"
   },
   "files": {
     "data.json": {
-      "sha256": "1adb925636b4f9d4450ea148f03d48dcb96ab8df6c078dc67c0c6d6951a39acc",
+      "sha256": "ff73f9f04a028d03d6c7bea4dd91a6d8cf1e1dec939ffaeedb2cffa9d5fb5db8",
       "size": 282519,
-      "url": "releases/2026.12.09.173/data.json"
+      "url": "releases/2026.12.17.183/data.json"
     },
     "patches.json": {
-      "sha256": "66eebfcce43e2119a879cf2d61e4310ec516cf1fd7450d886bb7715ca3bf01dc",
-      "size": 3010,
-      "url": "releases/2026.12.09.173/patches.json"
+      "sha256": "e7cbdc67d03ea9bf3dc0c3bcdffce9fae1169b7ea1db14c1ce5399ebbe78c653",
+      "size": 3279,
+      "url": "releases/2026.12.17.183/patches.json"
     }
   }
 }
