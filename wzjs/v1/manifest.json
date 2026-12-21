@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.17.183",
+  "dataVersion": "2026.12.21.197",
   "engineVersion": "1.0.0",
   "minAppVersion": "2.1.0",
-  "publishedAt": "2026-12-16T21:08:24+0000",
-  "notes": "自动更新：12月17日版本更新公告",
+  "publishedAt": "2026-12-21T15:30:59+0000",
+  "notes": "自动更新：12月22日抢先服S46赛季版本更新公告",
   "patch": {
-    "id": "813864",
-    "title": "12月17日版本更新公告",
-    "date": "2026-12-16",
-    "sourceUrl": "https://pvp.qq.com/web201706/newsdetail.shtml?G_Biz=18&tid=813864"
+    "id": "813962",
+    "title": "12月22日抢先服S46赛季版本更新公告",
+    "date": "2026-12-21",
+    "sourceUrl": "https://pvp.qq.com/web201706/newsdetail.shtml?G_Biz=18&tid=813962"
   },
   "files": {
     "data.json": {
-      "sha256": "ff73f9f04a028d03d6c7bea4dd91a6d8cf1e1dec939ffaeedb2cffa9d5fb5db8",
+      "sha256": "0a4585759c86bc9d89730c30f7f45bfde12897e6fcad600b8bb8b34b3b02c58c",
       "size": 282519,
-      "url": "releases/2026.12.17.183/data.json"
+      "url": "releases/2026.12.21.197/data.json"
     },
     "patches.json": {
-      "sha256": "e7cbdc67d03ea9bf3dc0c3bcdffce9fae1169b7ea1db14c1ce5399ebbe78c653",
-      "size": 3279,
-      "url": "releases/2026.12.17.183/patches.json"
+      "sha256": "1ee4acb22387fa7e661377082747a80f156baf80c2a4c0b45d61b779a426b4f1",
+      "size": 36699,
+      "url": "releases/2026.12.21.197/patches.json"
     }
   }
 }
